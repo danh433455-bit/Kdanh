@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tool VIP Baccarat</title>
+
+<style>
+body{
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+.container{
+    margin-top: 50px;
+}
+button{
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+}
+.player{background: blue;}
+.banker{background: red;}
+.tie{background: green;}
+.result{
+    font-size: 30px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🔥 TOOL VIP 🔥</h1>
+    <p>Dự đoán Baccarat</p>
+
+    <button class="player" onclick="predict('P')">PLAYER</button>
+    <button class="banker" onclick="predict('B')">BANKER</button>
+    <button class="tie" onclick="predict('T')">TIE</button>
+
+    <div class="result" id="result">---</div>
+</div>
+
+<script>
+function predict(choice){
+    let random = Math.random();
+
+    let result = "";
+    if(random < 0.45){
+        result = "PLAYER 🔵";
+    }else if(random < 0.9){
+        result = "BANKER 🔴";
+    }else{
+        result = "TIE 🟢";
+    }
+
+    document.getElementById("result").innerText = "Dự đoán: " + result;
+}
+</script>
+
+</body>
+</html>
